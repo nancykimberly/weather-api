@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: weather-api
+    runtime: python
+    buildCommand: pip install -r requirements-prod.txt
+    startCommand: gunicorn app:app
